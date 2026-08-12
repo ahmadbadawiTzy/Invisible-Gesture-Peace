@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+.DS_Store
+models/*.task
+models/*.tflite
+assets/background/*.jpg
+assets/background/*.png
+docs/*
